@@ -1,0 +1,29 @@
+{
+  "name": "cms-starter-gatsby",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "develop": "gatsby develop",
+    "build": "gatsby build",
+    "start": "node server/index.mjs",
+    "clean": "gatsby clean",
+    "typecheck": "tsc --noEmit",
+    "cms:types": "cms-orbit generate --out src/cms/types.ts"
+  },
+  "dependencies": {
+    "@bifrost-orbit-cms/sdk": "^0.20.0",
+    "sirv": "^3.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "gatsby": "^5.16.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3"
+  }
+}
