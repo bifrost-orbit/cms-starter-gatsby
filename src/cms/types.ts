@@ -1,5 +1,5 @@
 // Types for the components this starter draws. Run `npm run cms:types` to replace them with your space's own.
-import type { CmsLink, CmsNode, CmsRichText } from "@bifrost-orbit-cms/sdk";
+import type { CmsImage, CmsLink, CmsNode, CmsRichText } from "@bifrost-orbit-cms/sdk";
 
 export interface ActionBlock {
   type: "action"
@@ -21,6 +21,15 @@ export interface FeatureItemBlock {
   body?: string
 }
 
+export interface FeatureSpotlightBlock {
+  type: "featureSpotlight"
+  eyebrow?: string
+  heading: string
+  body?: CmsRichText
+  image?: CmsImage | null
+  action?: CmsNode<ActionBlock> | null
+}
+
 export interface HeroBlock {
   type: "hero"
   eyebrow?: string
@@ -36,6 +45,7 @@ declare module "@bifrost-orbit-cms/sdk" {
     action: ActionBlock
     featureGrid: FeatureGridBlock
     featureItem: FeatureItemBlock
+    featureSpotlight: FeatureSpotlightBlock
     hero: HeroBlock
   }
 }
